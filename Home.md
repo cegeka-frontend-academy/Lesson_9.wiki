@@ -10,21 +10,25 @@
 
 2. Webpack
 
-- import a function from lodash (ex camelCase )
-- setup webpack
-- run with npm and adjust index.html to include the generated new file
--------
+- for testing the bundling with other libraries, import a function from lodash (ex camelCase ) in src/index.js and use it
+- Create the file, webpack.config.js with the contents:
 
+module.exports = {
+	entry: /* TODO: path to the developed file app.js or index.js */ 
+	output: {
+		filename: /* TODO: destination for generated bundle */
+	}
+} 
+- generate with webpack the dist build ( with npm build command) 
+- create index.html under dist folder, and reference the generated js. Then run the index.html in browser
+- you can do a comparison between referencing inside index.html the developed src/index.js vs referencing the generated .js file in the bundle
 
-3. Webpack- customization
-- create webpack.config
-- configure & run the app
-- reference the generated bundle file in index.html & run it
-- examine the "dist" folder
 ------
-4. Webpack- loader
+3. Webpack- loader
 - install sass-loader and node-sass
-- add as loader in webpack
+- add as loader in webpack.config.js
+- create a .scss under src/styles file and write your code and save it (ex style.scss)
+- reference it inside your src/index.js file (ex import "./styles/style.scss") 
 
 --------
 5. Webpack - Automation
