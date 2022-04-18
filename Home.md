@@ -11,7 +11,7 @@
 2. Webpack
 
 - for testing the bundling with other libraries, import a function from lodash (ex camelCase ) in src/index.js and use it
-- Create the file, webpack.config.js with the contents:
+- Create the file, webpack.config.js with the following content:
 
 `module.exports = {`
 	`entry: /* TODO: path to the developed file app.js or index.js */ `
