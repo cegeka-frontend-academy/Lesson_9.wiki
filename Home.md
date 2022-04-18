@@ -2,8 +2,9 @@
 
 - install Node
 - install momentjs, lodash
-- install webpack as development dependency
-- install typescript as global dependency
+
+- install typescript as global dependency and use it: create a .ts file, create a class tsc [filename.ts]
+- install webpack as development dependency, this will help you to prepare for the next step
 
 ---
 
