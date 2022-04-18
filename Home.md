@@ -40,11 +40,11 @@
 --------
 5. Webpack Plugin 
 - install html-webpack-plugin
+- create a html file under src (ex template.html) and take care of it when setting up the html plugin
 - configure in webpack.config.js
 - take care of cashing (add the content hash to the name of the generated file)
 - implement auto clean ( the "clean" property in webpack.config)
-- create a html file under src (ex template.html) and take care of it when setting up the html plugin
-- run the solution
+- run the solution (build & then serve it)
 
 ----------------------
 
