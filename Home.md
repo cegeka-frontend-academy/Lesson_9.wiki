@@ -13,12 +13,12 @@
 - for testing the bundling with other libraries, import a function from lodash (ex camelCase ) in src/index.js and use it
 - Create the file, webpack.config.js with the contents:
 
-module.exports = {
-	entry: /* TODO: path to the developed file app.js or index.js */ 
-	output: {
-		filename: /* TODO: destination for generated bundle */
-	}
-} 
+`module.exports = {`
+	`entry: /* TODO: path to the developed file app.js or index.js */ `
+	`output: {`
+		`filename: /* TODO: destination for generated bundle */`
+	`}`
+`} `
 - generate with webpack the dist build ( with npm build command) 
 - create index.html under dist folder, and reference the generated js. Then run the index.html in browser
 - you can do a comparison between referencing inside index.html the developed src/index.js vs referencing the generated .js file in the bundle
