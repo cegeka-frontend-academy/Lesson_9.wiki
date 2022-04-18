@@ -31,24 +31,25 @@ module.exports = {
 - reference it inside your src/index.js file (ex import "./styles/style.scss") 
 
 --------
-5. Webpack - Automation
+4. Webpack - Automation
 - install webpack-dev-server
-- configure it in webpack.config.js
-- demonstrate live bundling & reloading capabilities
+- configure it in webpack.config.js (devServer property)
+- demonstrate live bundling & reloading capabilities by updating src/index.js
 
 --------
-6. Webpack Plugin 
+5. Webpack Plugin 
 - install html-webpack-plugin
 - configure in webpack.config.js
-- take care of cashing
-- be carefull to auto clean
-- create template.html
+- take care of cashing (add the content hash to the name of the generated file)
+- implement auto clean ( the "clean" property in webpack.config)
+- create a html file under src (ex template.html) and take care of it when setting up the html plugin
 - run the solution
 
 ----------------------
 
-7. More build tools
+6. More build tools
 - in webpack.config.js add source-map capability
-- install babel as a DEV dependency
-- modes: development vs prod
-- bundle analyzer
+- install babel as a DEV dependency and set it up as in presentation
+- modes: development vs prod (inspect in js files inside dist folder)
+- install the bundle analyser and watch for libraries that are slowing your app
+- install airbnb eslint and configure 
