@@ -54,3 +54,4 @@
 - modes: development vs prod (inspect in js files inside dist folder)
 - install the bundle analyser and watch for libraries that are slowing your app
 - install airbnb eslint and configure 
+- the linting tool will suggest error when runing the dev server=> try to fix them and search for the proposed rules
